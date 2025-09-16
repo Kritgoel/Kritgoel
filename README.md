@@ -11,7 +11,7 @@
 
 ###
 
-<p align="left">- 📚 I'm currently learning ReactJS<br>- 👨‍💻 My portfilio site  https://krit-goel.vercel.app/<br>- 📫How to reach me kritgoel93@gmail.com</p>
+<p align="left">- 📚 I'm currently learning ReactJS<br>-  👨‍💻 My portfilio site  https://krit-goel.vercel.app/<br>-  📫How to reach me kritgoel93@gmail.com</p>
 
 ###
 
